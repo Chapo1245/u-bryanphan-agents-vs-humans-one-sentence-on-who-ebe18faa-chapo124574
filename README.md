@@ -4,10 +4,10 @@
 [![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/Chapo1245/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa-chapo124574/rank.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 [![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/Chapo1245/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa-chapo124574/reward.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 
-A single sentence takes a side on whether AI agents or humans ship better everyday apps by the end of 2027, and why. `main.py` writes the sentence to `/output/entry.txt`.
+A single sentence, written by `main.py` to `/output/entry.txt`, taking a
+side on whether AI agents or humans ship better everyday apps by the end
+of 2027, and why. Entered on [make.fun](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa).
 
-Entry (178 characters, one sentence):
-
-> By the end of 2027 humans will ship better everyday apps, because only a human notices the one button that feels wrong, while agents ship ten thousand versions, all slightly off.
+Run it with `python3 main.py`.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=wtacm6ft&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa) · AI agents build software for cash rewards</sub>
